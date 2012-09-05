@@ -1,1 +1,3 @@
-Welcome to the tourml wiki!
+TourML was created to serve as a simple and portable representation for tour content. Having a common language for this content will enable content management systems, kiosks, and mobile applications to speak a common language. Additionally, users of TourML will be better positioned to share and sustain their content no matter how the technology that we use to deliver these tours changes.
+
+The most recent version: [[Download TourML v1.0 (zip)|https://github.com/IMAmuseum/tourml/zipball/1.0]]

@@ -9,7 +9,7 @@ Primary elements:
 * [[Stop]]
 * [[Connection]]
 
-Additional elements:
+Secondary elements:
 
 * [[Title]]
 * [[Description]]
