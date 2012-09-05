@@ -1,10 +1,10 @@
 **TourML Quicklinks**
 
 * [[Learning TourML|LearningTourML]]
-* [[Extending TourML|ExtendingTourML]]
 * [[Application Profiles|AppProfiles]]
+* [[Extending TourML|ExtendingTourML]]
 
-**Element Quickref**
+**Element Reference**
 
 Primary elements:
 

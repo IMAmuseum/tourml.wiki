@@ -12,4 +12,7 @@ The most recent version of TourML is always available from the [[GitHub reposito
 
 TourML is distributed under a [[Creative Commons Attribution-NoDerivs 3.0 Unported License|http://creativecommons.org/licenses/by-nd/3.0/]]. As TourML is an open specification meant to support any kind of tour content, this license was selected to help ensure that variants of the TourML specification do not detract from the original goal, having an agreed upon specification for the community. It is our hope that any limitations found in TourML can be addressed in future versions of the specification. This license does not restrict the usage of TourML in commercial products.
 
-### Learning TourML
+### Getting Started
+
+1. Visit the [[learning TourML]] page in order to better understand the specification.
+2. 
