@@ -15,4 +15,5 @@ TourML is distributed under a [[Creative Commons Attribution-NoDerivs 3.0 Unport
 ### Getting Started
 
 1. Visit the [[learning TourML]] page in order to better understand the specification.
-2. 
+2. Explore [[application profiles|AppProfiles]] and how they can be used to support the import and export of TourML.
+3. For the pros, an explanation on how you can [[extend TourML|ExtendingTourML]] for highly customized needs.
