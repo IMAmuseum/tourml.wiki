@@ -1,5 +1,7 @@
 TourML is a specification for the content and structure of interpretive tours. It has been developed by the cultural community, though its application is not specific and could easily be used by other fields.
 
+### The Basics
+
 Each TourML document (a.k.a. instance) contains either a single [[Tour]] or a [[TourSet]], which is a wrapper for multiple tours.
 
 Each tour's content and structure is represented by 3 primary elements, [[Asset]], [[Stop]], and [[Connection]].
