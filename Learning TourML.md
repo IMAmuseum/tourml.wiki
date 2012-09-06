@@ -27,9 +27,9 @@ Here is an example of an extremely simple TourML instance containing 1 Stop:
 ```xml
   <?xml version="1.0" encoding="UTF-8"?>
   <tourml:Tour xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xmlns:xsd="http://www.w3.org/2001/XMLSchema"
-	xmlns:tourml="http://tapintomuseums.org/TourML"
-	tourml:id="Example Tour">
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+    xmlns:tourml="http://tapintomuseums.org/TourML"
+    tourml:id="tour-1">
     
     <tourml:Asset tourml:id="video-1">
       <tourml:Source tourml:uri="video.mov">
@@ -42,3 +42,9 @@ Here is an example of an extremely simple TourML instance containing 1 Stop:
     
   </tourml:Tour>
 ```
+
+### A Note about Navigation
+
+One of the first questions that comes up is "How do I navigate to a stop?". Usually the answer depends greatly on the technology you are using or the specifics of your applications. The goal of TourML is to represent the contents and structure of your tours. Those things should remain reusable and repurposable as technology changes or as your tour spans multiple platforms.
+
+Given these considerations, you can still embed information along with your tour to drive your specific navigation. For example, the [[TAP iOS application|https://github.com/IMAmuseum/tap-ios/wiki]] offers a traditional numeric keypad for nonlinear user navigation. Each stop in the tour is then assign a unique keycode. These keycodes are encoded as a [[Property]] for each stop. This allows the TAP application to locate the stop corresponding to the keycode the user entered. This information is not critical to the tour content however. Another application could present the same tour content as a table listing of all stops, allowing users to choose one at a time to visit. This example helps to define the boundary between navigation and tour content/structure. TourML will always strive to not endorse or encode specific technologies or navigation methods within the specification. This approach ensures that TourML will remaine useful no matter how tecehnology changes.
