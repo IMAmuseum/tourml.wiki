@@ -1,5 +1,6 @@
 **TourML Quicklinks**
 
+* [[Home]]
 * [[Learning TourML]]
 * [[Application Profiles]]
 * [[Extending TourML]]
