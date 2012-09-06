@@ -7,7 +7,7 @@ TourML was created to serve as a simple and portable representation for tour con
 3. For the pros, an explanation on how you can [[extend TourML|Extending TourML]] for highly customized needs.
 4. Learn how to represent [[multilingual content|Multilingual Support]] in TourML.
 
-## Referencing TourML
+## Getting TourML
 
 The TourML specification is distributed as an [[XML Schema|http://www.w3.org/XML/Schema]].
 
