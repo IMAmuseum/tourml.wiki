@@ -15,4 +15,9 @@ That's about it. After a very naive first attempt, a great deal of feedback from
 
 ### TourML Documents
 
-TourML documents are XML files that are an instance of the [[TourML XML Schema|https://github.com/IMAmuseum/tourml/blob/1.0/TourML.xsd]]. (Learn more about [[XML|http://www.w3.org/XML/]] and [[XML Schema|http://www.w3.org/XML/Schema]].) The root element of all TourML documents must be either [[Tour]] or [[TourSet]].
+TourML documents are XML files that are an instance of the [[TourML XML Schema|https://github.com/IMAmuseum/tourml/blob/1.0/TourML.xsd]]. (Learn more about [[XML|http://www.w3.org/XML/]] and [[XML Schema|http://www.w3.org/XML/Schema]].) The root element of all TourML documents must be either [[Tour]] or [[TourSet]]. The Tour element contains the structure and content for a single tour. A TourSet element is a wrapper for grouping together one or more tours. Those tours can be either inline or pointers to other tours using the [[TourMLRef]] element. You can read more about this at the [[TourSet]] element documentation.
+
+Two example TourML instances are included with the specification:
+
+1. [[Example instance of a Tour|https://github.com/IMAmuseum/tourml/blob/1.0/TourMLInstanceExample.xml]]
+2. [[Example instance of a TourSet|https://github.com/IMAmuseum/tourml/blob/1.0/TourMLSetExample.xml]]

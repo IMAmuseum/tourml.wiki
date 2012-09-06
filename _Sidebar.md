@@ -3,6 +3,7 @@
 * [[Learning TourML|LearningTourML]]
 * [[Application Profiles|AppProfiles]]
 * [[Extending TourML|ExtendingTourML]]
+* [[Multilingual Support|Localization]]
 
 **Element Reference**
 
