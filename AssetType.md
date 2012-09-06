@@ -2,10 +2,10 @@ The Asset element contains or points to a resource which is a part of a Tour.
 
 ### Specification (v1.0)
 
-type: _AssetType_ found inside: `[[Tour]]`
+type: **AssetType** found inside: `[[Tour]]`
 
-* choice: `[[Source]]` or `[[Content]]` _(1..*)_
-* elem: `[[PropertySet]]` _(0..1)_
+* choice: `[[Source|AssetSourceType]]` or `[[Content|AssetContentType]]` _(1..*)_
+* elem: `[[PropertySet|PropertySetType]]` _(0..1)_
 * attr: `id` _(required)_
 * attr: `type` _(optional)_
 

@@ -2,12 +2,12 @@ The Tour element contains the structure and content for a single tour or part of
 
 ### Specification (v1.0)
 
-type: _TourType_
+type: **TourType**
 
-* elem: `[[TourMetadata]]` _(0..1)_
-* elem: `[[Asset]]` _(1..*)_
-* elem: `[[Stop]]` _(0..*)_
-* elem: `[[Connection]]` _(0..*)_
+* elem: `[[TourMetadata|TourMetadataType]]` _(0..1)_
+* elem: `[[Asset|AssetType]]` _(1..*)_
+* elem: `[[Stop|StopType]]` _(0..*)_
+* elem: `[[Connection|ConnectionType]]` _(0..*)_
 * attr: `id` _(required)_
 * attr: `lastModified` _(optional)_
   

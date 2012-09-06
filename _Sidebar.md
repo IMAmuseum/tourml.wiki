@@ -9,27 +9,27 @@
 
 **Element Reference**
 
-Primary elements:
+Elements:
 
 * [[Tour]]
 * [[TourSet]]
-* [[TourMetadata]]
-* [[Asset]]
-* [[Stop]]
-* [[Connection]]
 
-Secondary elements:
+Types:
 
-* [[Title]]
-* [[Description]]
-* [[Author]]
-* [[TourMLRef]]
-* [[RootStopRef]]
-* [[AppResource]]
-* [[PropertySet]]
-* [[Source]]
-* [[Content]]
-* [[Rights]]
+* [[TourMetadataType]]
+* [[TourMLRefType]]
+* [[AssetType]]
+* [[StopType]]
+* [[ConnectionType]]
+* [[AssetSourceType]]
+* [[AssetContentType]]
+* [[RightsType]]
+* [[StopRefType]]
+* [[AssetRefType]]
+* [[TitleType]]
+* [[DescriptionType]]
+* [[PropertySetType]]
+* [[PropertyType]]
 
 **Other Links**
 
