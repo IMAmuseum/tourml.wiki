@@ -21,3 +21,24 @@ Two example TourML instances are included with the specification:
 
 1. [[Example instance of a Tour|https://github.com/IMAmuseum/tourml/blob/1.0/TourMLInstanceExample.xml]]
 2. [[Example instance of a TourSet|https://github.com/IMAmuseum/tourml/blob/1.0/TourMLSetExample.xml]]
+
+Here is an example of an extremely simple TourML instance containing 1 Stop:
+
+```xml
+  <?xml version="1.0" encoding="UTF-8"?>
+  <tourml:Tour xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+	xmlns:tourml="http://tapintomuseums.org/TourML"
+	tourml:id="Example Tour">
+    
+    <tourml:Asset tourml:id="video-1">
+      <tourml:Source tourml:uri="video.mov">
+    </tourml:Asset>
+    
+    <tourml:Stop tourml:id="stop-1">
+      <tourml:Title>A Video Stop</tourml:Title>
+      <tourml:AssetRef tourml:id="video-1" />
+    </tourml:Stop>
+    
+  </tourml:Tour>
+```

@@ -5,6 +5,7 @@ TourML was created to serve as a simple and portable representation for tour con
 1. Visit the [[learning TourML|Learning TourML]] page in order to better understand the specification.
 2. Explore [[application profiles|Application Profiles]] and how they can be used to support the import and export of TourML.
 3. For the pros, an explanation on how you can [[extend TourML|Extending TourML]] for highly customized needs.
+4. Learn how to represent [[multilingual content|Multilingual Support]] in TourML.
 
 ## Referencing TourML
 
