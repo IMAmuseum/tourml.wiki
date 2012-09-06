@@ -7,7 +7,7 @@
 * [[Extending TourML]]
 * [[Multilingual Support]]
 
-**Element Reference**
+**TourML Reference**
 
 Elements:
 
