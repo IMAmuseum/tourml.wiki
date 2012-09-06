@@ -2,7 +2,8 @@ The TourMetadata element contains the descriptive metadata for the Tour as a who
 
 ### Specification (v1.0)
 
-* type: _TourMetadataType_
+type: _TourMetadataType_ found inside: `[[Tour]]`
+
 * elem: `[[Title]]` _(0..*)_
 * elem: `[[Description]]` _(0..*)_
 * elem: `[[Author]]` _(0..*)_
