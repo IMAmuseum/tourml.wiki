@@ -10,5 +10,9 @@ Each tour's content and structure is represented by 3 primary elements, [[Asset]
 2. [[Stops|Stop]] are a set of Assets that are meant to be experienced together.
 3. [[Connections|Connection]] represent a movement from one Stop to another.
 
-[[img/Directed_graph_cyclic.png|float|align=right|frame|alt=An example directed cyclic graph]]
+[[img/Directed_graph_cyclic.png|float|align=right|frame|alt=A simple directed cyclic graph]]
 That's about it. After a very naive first attempt, a great deal of feedback from professionals and vendors from the cultural sector, and the evaluation of TourML against a large variety of tours, TourML has boiled down to these 3 primary components. Stops and Connections allow you to build a [[directed cycle graph|http://en.wikipedia.org/wiki/Cycle_graph#Directed_cycle_graph]] that represents the structure of the tour and allowed movements between the Stops. Stops then reference the Assets that are a part of the user experience. Assets are pulled out separately in order to allow them to be shared amongst Stops.
+
+### TourML Documents
+
+TourML documents are XML files that are an instance of the [[TourML XML Schema|https://github.com/IMAmuseum/tourml/blob/1.0/TourML.xsd]]. (Learn more about [[XML|http://www.w3.org/XML/]] and [[XML Schema|http://www.w3.org/XML/Schema]].) The root element of all TourML documents must be either [[Tour]] or [[TourSet]].
