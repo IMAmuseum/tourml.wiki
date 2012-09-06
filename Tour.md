@@ -2,7 +2,7 @@ The Tour element contains the structure and content for a single tour or part of
 
 ### Specification (v1.0)
 
-type: **TourType**
+**Tour**
 
 * elem: `[[TourMetadata|TourMetadataType]]` _(0..1)_
 * elem: `[[Asset|AssetType]]` _(1..*)_

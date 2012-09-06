@@ -1,8 +1,8 @@
-The Asset element contains or points to a resource which is a part of a Tour.
+The AssetType contains or points to a resource which is a part of a Tour.
 
 ### Specification (v1.0)
 
-type: **AssetType** found inside: `[[Tour]]`
+**AssetType** found inside: `[[Tour]]`
 
 * choice: `[[Source|AssetSourceType]]` or `[[Content|AssetContentType]]` _(1..*)_
 * elem: `[[PropertySet|PropertySetType]]` _(0..1)_
