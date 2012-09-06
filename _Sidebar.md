@@ -1,9 +1,9 @@
 **TourML Quicklinks**
 
-* [[Learning TourML|LearningTourML]]
-* [[Application Profiles|AppProfiles]]
-* [[Extending TourML|ExtendingTourML]]
-* [[Multilingual Support|Localization]]
+* [[Learning TourML]]
+* [[Application Profiles]]
+* [[Extending TourML]]
+* [[Multilingual Support]]
 
 **Element Reference**
 
