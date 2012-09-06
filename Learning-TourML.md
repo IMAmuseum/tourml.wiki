@@ -29,7 +29,7 @@ Here is an example of an extremely simple TourML instance containing 1 Stop:
   <tourml:Tour xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema"
     xmlns:tourml="http://tapintomuseums.org/TourML"
-    tourml:id="tour-1">
+    tourml:id="org.tapintomuseums.example.tour">
     
     <tourml:Asset tourml:id="video-1">
       <tourml:Source tourml:uri="video.mov">
