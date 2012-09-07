@@ -1,4 +1,4 @@
-The Stop type describes Assets that are meant to be experienced together.
+The StopType describes Assets that are meant to be experienced together.
 
 ### Specification (v1.0.0)
 
