@@ -1,6 +1,6 @@
 The AssetType contains or points to a resource which is a part of a Tour.
 
-### Specification (v1.0)
+### Specification (v1.0.0)
 
 **AssetType** found inside: `[[Tour]]`
 

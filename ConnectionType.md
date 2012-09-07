@@ -1,6 +1,6 @@
 The ConnectionType represents an allowed movement from one Stop to another.
 
-### Specification (v1.0)
+### Specification (v1.0.0)
 
 **ConnectionType** found inside: `[[Tour]]`
 

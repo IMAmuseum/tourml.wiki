@@ -1,6 +1,6 @@
 The PropertySetType allows for the embedding of arbitrary application specific data on various elements.
 
-### Specification (v1.0)
+### Specification (v1.0.0)
 
 **PropertySetType** found inside: `[[TourMetadataType]]`, `[[AssetType]]`, `[[StopType]]`, `[[AssetSourceType]]`, `[[AssetContentType]]`
 
