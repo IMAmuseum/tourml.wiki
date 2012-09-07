@@ -11,7 +11,7 @@ TourML was created to serve as a simple and portable representation for tour con
 
 The TourML specification is distributed as an [[XML Schema|http://www.w3.org/XML/Schema]].
 
-The most recent version: [[Download TourML v1.0.0 (zip)|https://github.com/IMAmuseum/tourml/zipball/1.0]]
+The most recent version: [[Download TourML v1.0.0 (zip)|https://github.com/IMAmuseum/tourml/zipball/latest]]
 
 The most recent version of TourML is always available from the [[GitHub repository|https://github.com/IMAmuseum/tourml]].
 
