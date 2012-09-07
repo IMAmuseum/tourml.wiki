@@ -1,6 +1,6 @@
 The TourMetadataType contains the descriptive metadata for a Tour as a whole.
 
-### Specification (v1.0)
+### Specification (v1.0.0)
 
 **TourMetadataType** found inside: `[[Tour]]`
 

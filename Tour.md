@@ -1,6 +1,6 @@
 The Tour element contains the structure and content for a single tour or part of a single tour.
 
-### Specification (v1.0)
+### Specification (v1.0.0)
 
 **Tour**
 

@@ -1,6 +1,6 @@
 The Stop type describes Assets that are meant to be experienced together.
 
-### Specification (v1.0)
+### Specification (v1.0.0)
 
 **StopType** found inside: `[[Tour]]`
 
