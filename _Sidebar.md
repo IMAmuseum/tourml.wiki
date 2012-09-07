@@ -29,7 +29,6 @@ Types:
 * [[TitleType]]
 * [[DescriptionType]]
 * [[PropertySetType]]
-* [[PropertyType]]
 
 **Other Links**
 
