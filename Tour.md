@@ -18,5 +18,3 @@ The Tour element contains the structure and content for a single tour or part of
 ### Description
 
 All TourML instance documents must begin with a Tour or [[TourSet]] element. It is the container for a single tour or part of a tour. Very large tours can be split over many TourML documents, but they must all have the same `id` attribute.
-
-The only required element for Tours is [[Asset]]. This supports the description of only Tour content and not its structure. This could be useful for collaborations that share content. (NOTE: Issue created for evaluating if Asset should even be required.)
