@@ -11,4 +11,4 @@ The TourSet element may contain 1 or more tours directly inline or by URI refere
 
 ### Description
 
-All TourML instance documents must begin with a Tour or [[TourSet]] element.
+All TourML instance documents must begin with a [[Tour]] or TourSet element.
