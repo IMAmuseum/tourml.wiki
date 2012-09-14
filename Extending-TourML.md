@@ -58,9 +58,9 @@ You can now create a new XML Schema instance using your extended TourML schema:
 
   <tourml:Stop xsi:type="sample:CustomStopType" tourml:view="geo-stop" tourml:id="geo-stop-1">
     <tourml:Title>Sample Geo Stop</tourml:Title>
-      <gml:Point srsDimension="2" srsName="http://www.opengis.net/def/crs/EPSG/0/4326">
-        <gml:pos>49.40 -123.26</gml:pos>
-      </gml:Point>
+    <gml:Point srsDimension="2" srsName="http://www.opengis.net/def/crs/EPSG/0/4326">
+      <gml:pos>49.40 -123.26</gml:pos>
+    </gml:Point>
   </tourml:Stop>
 
 </tourml:Tour>
