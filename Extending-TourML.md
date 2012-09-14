@@ -1,6 +1,6 @@
 As an alternative to [[application profiles|Application Profiles]], you might want to formally extend the TourML specification in order to be able to include other XML Schemas. This is best demonstrated by example.
 
-Note: You can see these complete examples at [[SampleTourMLExtension.xsd|https://github.com/IMAmuseum/tourml/blob/master/SampleTourMLExtension.xsd]] and [[SampleTourMLExtensionInstance.xml|https://github.com/IMAmuseum/tourml/blob/master/SampleTourMLExtensionInstance.xml]].
+Note: You can see these complete examples at [[SampleTourMLExtension.xsd|https://github.com/IMAmuseum/tourml/blob/master/SampleTourMLExtension.xsd]] and [[SampleTourMLExtensionInstance.xml|https://github.com/IMAmuseum/tourml/blob/master/SampleTourMLExtensionInstance.xml]]. For more information on extending XML Schemas refer to the [[w3schools reference|http://www.w3schools.com/schema/el_extension.asp]].
 
 Here is the TourML v1.0.0 specification for the [[StopType]]:
 
