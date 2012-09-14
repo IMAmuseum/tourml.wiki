@@ -10,4 +10,4 @@ Application profiles are also the answer to the question, "How do I import TourM
 
 It is up to each vendor, community, application, and/or individual to collaboratively agree upon an application profile for a specific domain. A great example of this tooling can be seen around the [[Geography Markup Language|http://en.wikipedia.org/wiki/Geography_Markup_Language]] (GML). GML is a specification for geographic information. Like TourML, it is a very open and flexible specification. Specific domains have thus created [[specific application profiles for the GML specification|http://en.wikipedia.org/wiki/GML_Application_Schemas]].
 
-For information on how to build on top of the TourML specification, refer to the [[extending TourML|Extending TourML]] documentation.
+For information on how to build on top of the TourML specification, refer to the [[extending TourML|Extending TourML]] documentation
