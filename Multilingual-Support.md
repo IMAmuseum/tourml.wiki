@@ -1,0 +1,1 @@
+All localizable parts of TourML optionally allow for specifying the language using the `xml:lang` attribute from http://www.w3.org/XML/1998/namespace. The elements using this attribute are all repeatable for allowing the inclusion of multiple language representations of the same content.
