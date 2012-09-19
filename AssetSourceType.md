@@ -23,3 +23,4 @@ The AssetSourceType allows for the referencing of external assets by URI.
   `part` = A single Asset can be comprised of multiple source documents. This optional attribute allows applications to know which part of an Asset this Source is.
 
 ### Description
+
