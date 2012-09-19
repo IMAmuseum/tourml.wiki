@@ -17,3 +17,4 @@ The StopType describes Assets that are meant to be experienced together.
 
 ### Description
 
+The primary purpose of a Stop is to pull together Assets and describe how they are used in order to present a narrative component to a user. Stop identifiers must be unique throughout the same Tour. The `view` attribute (getting its name from the model-view-controller paradigm) is used to specify the name of the view in the application that should render this Stop. It is up to applications to correctly implement any views that appear within a Tour.
