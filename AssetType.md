@@ -15,3 +15,4 @@ The AssetType contains or points to a resource which is a part of a Tour.
 
 ### Description
 
+Assets are reusable pieces of media or content that can be used within a Tour. Assets can either be referenced by URI using a [[Source|AssetSourceType]] element or the contents can be placed directly inside the TourML instance using a [[Content|AssetContentType]] element. Asset identifiers must be unique throughout the same Tour. The optional `type` attribute is useful for classifying Assets within an application.
