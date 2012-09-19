@@ -13,3 +13,4 @@ The TourMLRefType is used for referencing external TourML instances within a Tou
 
 ### Description
 
+The TourMLRefType is used for referencing other TourML instance documents by URI. This is useful for listing many different TourML instances together within a [[TourSet]].
