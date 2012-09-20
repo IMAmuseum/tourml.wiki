@@ -10,3 +10,4 @@ The DescriptionType is a container for Tout and Stop titles.
 
 ### Description
 
+A simple reusable element for adding descriptions to [[Tours|Tour]] and [[Stops|StopType]].

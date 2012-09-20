@@ -10,3 +10,4 @@ The TitleType is a container for Tour and Stop titles.
 
 ### Description
 
+A simple reusable element for adding titles to [[Tours|Tour]] and [[Stops|StopType]].
