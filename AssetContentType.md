@@ -21,3 +21,5 @@ The AssetContentType allows for the embedding of Asset contents inline a TourML 
   `part` = A single Asset can be comprised of multiple source documents. This optional attribute allows applications to know which part of an Asset this Source is.
 
 ### Description
+
+Assets in TourML can either be referenced by a URI or embedded directly in instance documents. The AssetContentType is used to embed contents directly in instance documents. Any kind of text content can be placed inside the Data element. Binary content can be encoded in a text format such as Base64 as a means of embedding in the document.

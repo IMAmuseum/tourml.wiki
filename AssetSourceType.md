@@ -24,3 +24,4 @@ The AssetSourceType allows for the referencing of external assets by URI.
 
 ### Description
 
+Assets in TourML can either be referenced by a URI or embedded directly in instance documents. The AssetSourceType is used to reference remote Assets by URI.
