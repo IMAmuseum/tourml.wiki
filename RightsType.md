@@ -12,3 +12,5 @@ The RightsType is used for expressing copyright information on Assets.
   `id` = A well-formed URI for referencing an external copyright source.
 
 ### Description
+
+The Rights element allows for the attachment of copyright and credit information directly on Assets. Additionally, rights information can be referenced by a URI.
