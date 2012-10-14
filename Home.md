@@ -21,5 +21,5 @@ Visit the *Element Reference* links in the right sidebar to see a description of
 
 TourML is distributed under a [[Creative Commons Attribution-NoDerivs 3.0 Unported License|http://creativecommons.org/licenses/by-nd/3.0/]]. As TourML is an open specification meant to support any kind of tour content, this license was selected to help ensure that variants of the TourML specification do not detract from the original goal, having an agreed upon specification for the community. It is our hope that any limitations found in TourML can be addressed in future versions of the specification. This license does not restrict the usage of TourML in commercial products.
 
-## Test and Examples
+## Tests and Examples
 The community is working on a set of [[examples|TourML Examples]] for testing, benchmarking which should also serve as template(s) for TourML tour developers.
