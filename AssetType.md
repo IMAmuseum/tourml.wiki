@@ -4,7 +4,7 @@ The AssetType contains or points to a resource which is a part of a Tour.
 
 **AssetType** found inside: `[[Tour]]`
 
-* choice: `[[Source|AssetSourceType]]` or `[[Content|AssetContentType]]` _(1..*)_
+* choice: `[[Source|AssetSourceType]]` and/or `[[Content|AssetContentType]]` _(1..*)_
 * elem: `[[PropertySet|PropertySetType]]` _(0..1)_
 * attr: `id` _(required)_
 * attr: `type` _(optional)_
