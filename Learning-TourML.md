@@ -19,8 +19,8 @@ TourML documents are XML files that are an instance of the [[TourML XML Schema|h
 
 Two example TourML instances are included with the specification:
 
-1. [[Example instance of a Tour|https://github.com/IMAmuseum/tourml/blob/1.0/TourMLInstanceExample.xml]]
-2. [[Example instance of a TourSet|https://github.com/IMAmuseum/tourml/blob/1.0/TourMLSetExample.xml]]
+1. [[Example instance of a Tour|https://github.com/IMAmuseum/tourml/blob/v1.0.0/TourMLInstanceExample.xml]]
+2. [[Example instance of a TourSet|https://github.com/IMAmuseum/tourml/blob/v1.0.0/TourMLSetExample.xml]]
 
 Here is an example of an extremely simple TourML instance containing 1 Stop:
 
